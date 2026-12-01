@@ -1,0 +1,1 @@
+import{d as e}from"./cos.DPKZx9jW.js";var t=document.querySelector(`[data-model]`)?.dataset.model;t&&(e(t),document.querySelector(`[data-garaj-salvat]`).hidden=!1);

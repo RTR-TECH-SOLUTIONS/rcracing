@@ -1,0 +1,1 @@
+import{n as e}from"./firma.I3ZRmbTb.js";document.querySelector(`[data-buyback]`)?.addEventListener(`submit`,t=>{t.preventDefault();let n=t.currentTarget;if(!n.reportValidity())return;let r=new FormData(n),i=`Bună ziua! Aș vrea o ofertă Buy Back.\nModel: ${r.get(`model`)}\nVechime: ${r.get(`vechime`)}\nStare: ${r.get(`stare`)||`-`}`;window.open(e(i),`_blank`,`noopener`)});
